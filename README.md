@@ -45,3 +45,7 @@ The project is modularly structured across separate files. Run the different com
 1. **Run the Graphical Simulator:**
    ```bash
    python gui.py
+   
+2. **Run the Backend Testing Suite:**
+   ```bash
+   python main.py
